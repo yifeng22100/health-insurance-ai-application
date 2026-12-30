@@ -62,6 +62,11 @@ Because this is a client-side-only app, the `GEMINI_API_KEY` ends up bundled int
 
 Alternatively, you can deploy the contents of `dist/` (after running `npm run build`) to any static host, such as Vercel, Netlify, or Cloudflare Pages.
 
+## Planning notes
+
+- [Combining HealthInsureAI with the fraud-detection notebook](docs/combining-fraud-detection-notebook.md) — an
+  open question on whether/how to merge in a separate scikit-learn fraud-detection prototype. Not yet decided.
+
 ## Stack
 
 React 19 + TypeScript + Vite, Tailwind CSS, Recharts + Plotly for visualization, React Router (hash-based, so
