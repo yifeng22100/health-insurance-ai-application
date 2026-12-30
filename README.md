@@ -48,6 +48,16 @@ npm run build
 
 The production build is output to `dist/`. Preview it locally with `npm run preview`.
 
+## Tests
+
+```
+npm test
+```
+
+Runs the [Vitest](https://vitest.dev/) suite once (`npm run test:watch` for watch mode). Covers the synthetic
+dataset generator's value ranges/invariants and a render/interaction test for the Body Composition Calculator.
+A [CI workflow](.github/workflows/ci.yml) runs type-checking and this test suite on every pull request.
+
 ## Deploying on GitHub
 
 This repo includes a [GitHub Actions workflow](.github/workflows/deploy.yml) that builds the app and publishes it to **GitHub Pages** on every push to `main`.
