@@ -48,6 +48,16 @@ npm run build
 
 The production build is output to `dist/`. Preview it locally with `npm run preview`.
 
+## Tests
+
+```
+npm test
+```
+
+Runs the [Vitest](https://vitest.dev/) suite once (`npm run test:watch` for watch mode). Covers the synthetic
+dataset generator's value ranges/invariants and a render/interaction test for the Body Composition Calculator.
+A [CI workflow](.github/workflows/ci.yml) runs type-checking and this test suite on every pull request.
+
 ## Deploying on GitHub
 
 This repo includes a [GitHub Actions workflow](.github/workflows/deploy.yml) that builds the app and publishes it to **GitHub Pages** on every push to `main`.
@@ -61,6 +71,11 @@ To enable it:
 Because this is a client-side-only app, the `GEMINI_API_KEY` ends up bundled into the built JavaScript that ships to the browser. Don't deploy this app publicly with a key that has billing enabled unless you're comfortable with that exposure — for a production deployment, proxy Gemini API calls through a backend instead.
 
 Alternatively, you can deploy the contents of `dist/` (after running `npm run build`) to any static host, such as Vercel, Netlify, or Cloudflare Pages.
+
+## Planning notes
+
+- [Combining HealthInsureAI with the fraud-detection notebook](docs/combining-fraud-detection-notebook.md) — an
+  open question on whether/how to merge in a separate scikit-learn fraud-detection prototype. Not yet decided.
 
 ## Stack
 
